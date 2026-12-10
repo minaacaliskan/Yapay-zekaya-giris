@@ -1,1 +1,1 @@
-# Yapay-zekaya-giri-
+# Yapay-zekaya-giriş
